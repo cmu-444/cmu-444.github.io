@@ -77,6 +77,8 @@ if schedule:
                 lectures[-1]['date'] = schedule_day['date']
                 lectures[-1]['type'] = schedule_day.get('type', '')
 
+                lectures[-1]['book'] = schedule_day.get('book', [])
+
                 if schedule_day['reading']['name'] != '':
                     lectures[-1]['reading'] = schedule_day['reading']
 

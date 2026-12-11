@@ -41,6 +41,13 @@ hide:
                 </a>
                 {% endif %}
 
+                {% for chapter in lecture.book %}
+                    <a class="label label-blue" href="{{chapter.link}}" target="_blank">
+                        <span class="material-symbols-outlined">menu_book</span>
+                        {{chapter.name}}
+                    </a>
+                {% endfor %}
+
                 {% if lecture.reading %}
                     <a class="label label-blue" href="{{lecture.reading.link}}" target="_blank">
                         <span class="material-symbols-outlined">link</span>
@@ -212,6 +219,7 @@ hide:
     <thead>
         <th><b>Date</b></th>
         <th><b>Lecture</b></th>
+        <th><b>Book</b></th>
         <th><b>Pre-lecture Reading</b></th>
         <th><b>Lab</b></th>
         <th><b>Problem Sets / Quiz</b></th>
@@ -230,6 +238,14 @@ hide:
                 {% elif schedule_day.lecture.name != "" %}
                     <b>{{schedule_day.lecture.name}}</b>
                 {% endif %}
+            </span></td>
+
+            <td><span class="schedule-book">
+                {% for chapter in schedule_day.book %}
+                    <a class="label label-blue" href="{{chapter.link}}" target="_blank" title="{{chapter.name}}">
+                        {{chapter.name.split(":")[0]}}
+                    </a>
+                {% endfor %}
             </span></td>
 
             <td><span class="schedule-reading">

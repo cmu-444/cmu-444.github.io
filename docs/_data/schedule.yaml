@@ -1,22 +1,27 @@
-# Spring 2027 tentative schedule, one entry per class weekday (Sun-Thu).
-# Generated from resources/S27 Course Schedule CSV (assignments and milestones from v1); edit by hand from now on.
+# GENERATED from cmu-444/cmu-444 schedule.yaml by tools/export_site.py. Do not hand-edit:
+# change schedule.yaml in the planning repo and re-export.
+# One entry per class weekday (Sun-Thu).
 # type: Lecture | Lab | Exam | No class (blank on non-meeting days)
 # lab = lab session (name, slides, handout); lecture is empty on lab days
 # assignment = individual assignments (I*); homework = project milestones (M*); both show under "Assignments & Project"
 # problemset = problem sets / quizzes
 # reading = pre-lecture reading for that day's lecture
+# book = chapters of the course book for that day's session ([] if none)
 
 - assignment:
-    deadline: ''
-    link: ''
-    name: ''
-    numDays: 0
+    deadline: Due Tue Jan 26
+    link: https://github.com/mlip-cmu/f2026/blob/main/assignments/I2_model.md
+    name: 'I1: Recommendation Model'
+    numDays: 1
+  book:
+  - link: https://mlip-cmu.github.io/book/01-introduction.html
+    name: 'Ch. 1: Introduction'
   date: Sun Jan 10
   homework:
     deadline: ''
     link: ''
     name: ''
-    numDays: 1
+    numDays: 0
   lab:
     handout: ''
     name: ''
@@ -39,6 +44,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Jan 11
   homework:
     deadline: ''
@@ -67,6 +73,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Tue Jan 12
   homework:
     deadline: ''
@@ -95,6 +102,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Jan 13
   homework:
     deadline: ''
@@ -123,6 +131,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Jan 14
   homework:
     deadline: ''
@@ -151,6 +160,15 @@
     link: ''
     name: ''
     numDays: 0
+  book:
+  - link: https://mlip-cmu.github.io/book/02-from-models-to-systems.html
+    name: 'Ch. 2: From Models to Systems'
+  - link: https://mlip-cmu.github.io/book/04-when-to-use-machine-learning.html
+    name: 'Ch. 4: When to use Machine Learning'
+  - link: https://mlip-cmu.github.io/book/05-setting-and-measuring-goals.html
+    name: 'Ch. 5: Setting and Measuring Goals'
+  - link: https://mlip-cmu.github.io/book/06-gathering-requirements.html
+    name: 'Ch. 6: Gathering Requirements'
   date: Sun Jan 17
   homework:
     deadline: ''
@@ -179,6 +197,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Jan 18
   homework:
     deadline: ''
@@ -204,15 +223,18 @@
 
 - assignment:
     deadline: ''
-    link: 'https://github.com/mlip-cmu/f2026/blob/main/assignments/I2_model.md'
-    name: 'I1: Recommendation Model'
-    numDays: 1
+    link: ''
+    name: ''
+    numDays: 0
+  book:
+  - link: https://mlip-cmu.github.io/book/07-planning-for-mistakes.html
+    name: 'Ch. 7: Planning for Mistakes'
   date: Tue Jan 19
   homework:
     deadline: ''
     link: ''
     name: ''
-    numDays: 1
+    numDays: 0
   lab:
     handout: ''
     name: ''
@@ -235,6 +257,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Jan 20
   homework:
     deadline: ''
@@ -263,6 +286,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Jan 21
   homework:
     deadline: ''
@@ -291,6 +315,9 @@
     link: ''
     name: ''
     numDays: 0
+  book:
+  - link: https://mlip-cmu.github.io/book/15-model-quality.html
+    name: 'Ch. 15: Model Quality'
   date: Sun Jan 24
   homework:
     deadline: ''
@@ -319,6 +346,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Jan 25
   homework:
     deadline: ''
@@ -343,10 +371,13 @@
   type: ''
 
 - assignment:
-    deadline: ''
-    link: 'https://github.com/mlip-cmu/f2026/blob/main/assignments/I3_risk.md'
+    deadline: Due Tue Feb 2
+    link: https://github.com/mlip-cmu/f2026/blob/main/assignments/I3_risk.md
     name: 'I2: Risk'
     numDays: 1
+  book:
+  - link: https://mlip-cmu.github.io/book/15-model-quality.html
+    name: 'Ch. 15: Model Quality'
   date: Tue Jan 26
   homework:
     deadline: ''
@@ -375,6 +406,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Jan 27
   homework:
     deadline: ''
@@ -403,6 +435,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Jan 28
   homework:
     deadline: ''
@@ -431,6 +464,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Sun Jan 31
   homework:
     deadline: ''
@@ -459,6 +493,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Feb 1
   homework:
     deadline: ''
@@ -487,19 +522,24 @@
     link: ''
     name: ''
     numDays: 0
+  book:
+  - link: https://mlip-cmu.github.io/book/10-deploying-a-model.html
+    name: 'Ch. 10: Deploying a Model'
+  - link: https://mlip-cmu.github.io/book/19-testing-and-experimenting-in-production.html
+    name: 'Ch. 19: Testing and Experimenting in Production'
   date: Tue Feb 2
   homework:
-    deadline: ''
-    link: ''
-    name: ''
-    numDays: 0
+    deadline: Due Tue Feb 16
+    link: https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md
+    name: 'M1: Modeling and First Deployment'
+    numDays: 1
   lab:
     handout: ''
     name: ''
     slides: ''
   lecture:
     link: ''
-    name: Deploying a Model
+    name: Deploying and Experimenting in Production
   problemset:
     deadline: ''
     link: ''
@@ -515,6 +555,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Feb 3
   homework:
     deadline: ''
@@ -543,6 +584,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Feb 4
   homework:
     deadline: ''
@@ -571,6 +613,11 @@
     link: ''
     name: ''
     numDays: 0
+  book:
+  - link: https://mlip-cmu.github.io/book/11-automating-the-pipeline.html
+    name: 'Ch. 11: Automating the Pipeline'
+  - link: https://mlip-cmu.github.io/book/17-pipeline-quality.html
+    name: 'Ch. 17: Pipeline Quality'
   date: Sun Feb 7
   homework:
     deadline: ''
@@ -583,7 +630,7 @@
     slides: ''
   lecture:
     link: ''
-    name: Automating and Testing ML Pipelines
+    name: Quiz 1 + Automating and Testing ML Pipelines
   problemset:
     deadline: ''
     link: ''
@@ -599,6 +646,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Feb 8
   homework:
     deadline: ''
@@ -627,6 +675,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Tue Feb 9
   homework:
     deadline: ''
@@ -655,6 +704,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Feb 10
   homework:
     deadline: ''
@@ -683,6 +733,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Feb 11
   homework:
     deadline: ''
@@ -711,6 +762,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Sun Feb 14
   homework:
     deadline: ''
@@ -739,6 +791,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Feb 15
   homework:
     deadline: ''
@@ -767,11 +820,14 @@
     link: ''
     name: ''
     numDays: 0
+  book:
+  - link: https://mlip-cmu.github.io/book/16-data-quality.html
+    name: 'Ch. 16: Data Quality'
   date: Tue Feb 16
   homework:
-    deadline: ''
-    link: 'https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md'
-    name: M1
+    deadline: Due Tue Mar 16
+    link: https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md
+    name: 'M2: Infrastructure Quality'
     numDays: 1
   lab:
     handout: ''
@@ -795,6 +851,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Feb 17
   homework:
     deadline: ''
@@ -823,6 +880,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Feb 18
   homework:
     deadline: ''
@@ -851,6 +909,9 @@
     link: ''
     name: ''
     numDays: 0
+  book:
+  - link: https://mlip-cmu.github.io/book/12-scaling-the-system.html
+    name: 'Ch. 12: Scaling the System'
   date: Sun Feb 21
   homework:
     deadline: ''
@@ -879,6 +940,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Feb 22
   homework:
     deadline: ''
@@ -907,12 +969,17 @@
     link: ''
     name: ''
     numDays: 0
+  book:
+  - link: https://mlip-cmu.github.io/book/13-planning-for-operations.html
+    name: 'Ch. 13: Planning for Operations'
+  - link: https://mlip-cmu.github.io/book/24-versioning-provenance-and-reproducibility.html
+    name: 'Ch. 24: Versioning, Provenance, and Reproducibility'
   date: Tue Feb 23
   homework:
     deadline: ''
     link: ''
     name: ''
-    numDays: 1
+    numDays: 0
   lab:
     handout: ''
     name: ''
@@ -935,6 +1002,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Feb 24
   homework:
     deadline: ''
@@ -963,6 +1031,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Feb 25
   homework:
     deadline: ''
@@ -991,6 +1060,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Sun Feb 28
   homework:
     deadline: ''
@@ -1019,6 +1089,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Mar 1
   homework:
     deadline: ''
@@ -1047,6 +1118,9 @@
     link: ''
     name: ''
     numDays: 0
+  book:
+  - link: https://mlip-cmu.github.io/book/28-security-and-privacy.html
+    name: 'Ch. 28: Security and Privacy'
   date: Tue Mar 2
   homework:
     deadline: ''
@@ -1059,7 +1133,7 @@
     slides: ''
   lecture:
     link: ''
-    name: Exam 1
+    name: Quiz 2 + Security
   problemset:
     deadline: ''
     link: ''
@@ -1068,13 +1142,14 @@
   reading:
     link: ''
     name: ''
-  type: Exam
+  type: Lecture
 
 - assignment:
     deadline: ''
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Mar 3
   homework:
     deadline: ''
@@ -1103,6 +1178,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Mar 4
   homework:
     deadline: ''
@@ -1131,6 +1207,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Sun Mar 7
   homework:
     deadline: ''
@@ -1159,6 +1236,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Mar 8
   homework:
     deadline: ''
@@ -1187,6 +1265,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Tue Mar 9
   homework:
     deadline: ''
@@ -1215,6 +1294,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Mar 10
   homework:
     deadline: ''
@@ -1243,6 +1323,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Mar 11
   homework:
     deadline: ''
@@ -1271,12 +1352,13 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Sun Mar 14
   homework:
     deadline: ''
     link: ''
     name: ''
-    numDays: 1
+    numDays: 0
   lab:
     handout: ''
     name: 'Monitoring: Prometheus and Grafana'
@@ -1299,6 +1381,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Mar 15
   homework:
     deadline: ''
@@ -1323,16 +1406,19 @@
   type: ''
 
 - assignment:
-    deadline: ''
-    link: ''
-    name: ''
-    numDays: 0
+    deadline: Due Tue Mar 23
+    link: https://github.com/mlip-cmu/f2026/blob/main/assignments/I4_agent_security.md
+    name: 'I3: Agent Security'
+    numDays: 1
+  book:
+  - link: https://mlip-cmu.github.io/book/27-safety.html
+    name: 'Ch. 27: Safety'
   date: Tue Mar 16
   homework:
     deadline: ''
     link: ''
     name: ''
-    numDays: 1
+    numDays: 0
   lab:
     handout: ''
     name: ''
@@ -1355,6 +1441,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Mar 17
   homework:
     deadline: ''
@@ -1383,6 +1470,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Mar 18
   homework:
     deadline: ''
@@ -1411,12 +1499,13 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Sun Mar 21
   homework:
     deadline: ''
     link: ''
     name: ''
-    numDays: 1
+    numDays: 0
   lab:
     handout: ''
     name: ''
@@ -1439,6 +1528,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Mar 22
   homework:
     deadline: ''
@@ -1467,11 +1557,12 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Tue Mar 23
   homework:
-    deadline: ''
-    link: 'https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md'
-    name: M2
+    deadline: Due Tue Apr 6
+    link: https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md
+    name: 'M3: Monitoring and CD'
     numDays: 1
   lab:
     handout: ''
@@ -1495,6 +1586,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Mar 24
   homework:
     deadline: ''
@@ -1523,6 +1615,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Mar 25
   homework:
     deadline: ''
@@ -1551,12 +1644,13 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Sun Mar 28
   homework:
     deadline: ''
     link: ''
     name: ''
-    numDays: 1
+    numDays: 0
   lab:
     handout: ''
     name: Agents and MCP
@@ -1579,6 +1673,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Mar 29
   homework:
     deadline: ''
@@ -1607,12 +1702,17 @@
     link: ''
     name: ''
     numDays: 0
+  book:
+  - link: https://mlip-cmu.github.io/book/25-explainability.html
+    name: 'Ch. 25: Explainability'
+  - link: https://mlip-cmu.github.io/book/29-transparency-and-accountability.html
+    name: 'Ch. 29: Transparency and Accountability'
   date: Tue Mar 30
   homework:
     deadline: ''
     link: ''
     name: ''
-    numDays: 1
+    numDays: 0
   lab:
     handout: ''
     name: ''
@@ -1635,6 +1735,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Mar 31
   homework:
     deadline: ''
@@ -1663,6 +1764,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Apr 1
   homework:
     deadline: ''
@@ -1691,6 +1793,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Sun Apr 4
   homework:
     deadline: ''
@@ -1719,6 +1822,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Apr 5
   homework:
     deadline: ''
@@ -1743,16 +1847,17 @@
   type: ''
 
 - assignment:
-    deadline: ''
-    link: ''
-    name: ''
-    numDays: 0
+    deadline: Due Tue Apr 13
+    link: https://github.com/mlip-cmu/f2026/blob/main/assignments/I5_explainability.md
+    name: 'I4: Explainability'
+    numDays: 1
+  book: []
   date: Tue Apr 6
   homework:
     deadline: ''
     link: ''
     name: ''
-    numDays: 1
+    numDays: 0
   lab:
     handout: ''
     name: ''
@@ -1775,6 +1880,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Apr 7
   homework:
     deadline: ''
@@ -1803,6 +1909,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Apr 8
   homework:
     deadline: ''
@@ -1831,19 +1938,20 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Sun Apr 11
   homework:
     deadline: ''
     link: ''
     name: ''
-    numDays: 1
+    numDays: 0
   lab:
     handout: ''
-    name: ''
+    name: Model Explainability Tools
     slides: ''
   lecture:
     link: ''
-    name: Operations Agent Case Study and Evaluation Workshop
+    name: ''
   problemset:
     deadline: ''
     link: ''
@@ -1852,13 +1960,14 @@
   reading:
     link: ''
     name: ''
-  type: Lecture
+  type: Lab
 
 - assignment:
     deadline: ''
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Apr 12
   homework:
     deadline: ''
@@ -1887,11 +1996,16 @@
     link: ''
     name: ''
     numDays: 0
+  book:
+  - link: https://mlip-cmu.github.io/book/23-responsible-engineering.html
+    name: 'Ch. 23: Responsible Engineering'
+  - link: https://mlip-cmu.github.io/book/26-fairness.html
+    name: 'Ch. 26: Fairness'
   date: Tue Apr 13
   homework:
-    deadline: ''
-    link: ''
-    name: ''
+    deadline: Due Tue Apr 20
+    link: https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md
+    name: 'M4: Fairness, Security and Feedback Loops'
     numDays: 1
   lab:
     handout: ''
@@ -1915,6 +2029,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Apr 14
   homework:
     deadline: ''
@@ -1943,6 +2058,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Apr 15
   homework:
     deadline: ''
@@ -1971,12 +2087,13 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Sun Apr 18
   homework:
     deadline: ''
     link: ''
     name: ''
-    numDays: 1
+    numDays: 0
   lab:
     handout: ''
     name: Operations Agent Evaluation and Security
@@ -1999,6 +2116,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Mon Apr 19
   homework:
     deadline: ''
@@ -2027,6 +2145,9 @@
     link: ''
     name: ''
     numDays: 0
+  book:
+  - link: https://mlip-cmu.github.io/book/22-technical-debt.html
+    name: 'Ch. 22: Technical Debt'
   date: Tue Apr 20
   homework:
     deadline: ''
@@ -2039,7 +2160,7 @@
     slides: ''
   lecture:
     link: ''
-    name: Exam 2
+    name: Quiz 3 + ML Technical Debt and Wrap-up
   problemset:
     deadline: ''
     link: ''
@@ -2048,13 +2169,14 @@
   reading:
     link: ''
     name: ''
-  type: Exam
+  type: Lecture
 
 - assignment:
     deadline: ''
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Wed Apr 21
   homework:
     deadline: ''
@@ -2083,6 +2205,7 @@
     link: ''
     name: ''
     numDays: 0
+  book: []
   date: Thu Apr 22
   homework:
     deadline: ''
