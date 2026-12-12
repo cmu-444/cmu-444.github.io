@@ -11,7 +11,7 @@ hide:
 The course is currently planned to be entirely in person for lectures, labs, and recitations. Most office hours will be in person, but some may be held over Zoom as well. The course uses Gradescope for assignment submission and grading; slides and handouts are posted here on the course website; GitHub is used to coordinate team work. We also use Slack for communication and team work: check your email during the first week of classes for the Slack sign up link.
 
 ## Prerequisites
-This class has a prerequisite of **17-313 Foundations of Software Engineering** or equivalent software engineering experience (for example, a summer course or an internship). We also assume basic machine learning knowledge, including training and evaluating a model. If you have not taken 17-313 but think you have similar experience, please get in touch with the instructor to obtain a waiver.
+This class has a prerequisite of **17-313 Foundations of Software Engineering** or previous software engineering experience (for example, an internship). We also assume basic machine learning knowledge, including training and evaluating a model. If you have not taken 17-313 but have software engineering experience, please get in touch with the instructor.
 
 ## Communication
 The primary form of communication within this course is through Slack. We will make announcements through a dedicated channel in Slack, and also provide channels for assignment clarifications and team-based communication. As such, we **highly recommend** that students install Slack on their phones / desktop with notifications enabled.
@@ -23,7 +23,7 @@ You can contact the course staff via both Slack and email. When contacting the c
 ## Teamwork
 Teamwork is an essential part of this course. The extended project is done in teams of 3-5 students. Teams will be assigned by the instructors and stay together for the entire project. Project milestones have a component that is graded for the entire team and a component that is graded individually.
 
-You already have experience working in software teams from 17-313; in this course, teams must coordinate around a live production system that keeps running for several weeks. We expect significant efforts in attempting to address team issues before asking the instructor and teaching assistants to step in. However, we will always be available to provide advice on how to navigate these issues.
+You already have experience working in software teams from 17-313 or industry; in this course, teams must coordinate around a live production system that keeps running for several weeks. We expect significant efforts in attempting to address team issues before asking the instructor and teaching assistants to step in. However, we will always be available to provide advice on how to navigate these issues.
 
 ## Textbook
 Various readings throughout the semester are available online or through the library. Many readings come from the (freely available) book [Machine Learning in Production: From Models to Products](https://mlip-cmu.github.io/book/) by Christian Kästner, which accompanies the course this class is adapted from. Additional readings are assembled from different sources and linked from the schedule.

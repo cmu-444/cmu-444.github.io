@@ -14,7 +14,7 @@ This course prepares software engineers to build and operate production-grade sy
 
 ## Who This Course Is For
 
-This course is for students who want to **build and operate AI-powered software systems** that people can depend on. We assume familiarity with core software engineering practices from **17-313 or equivalent experience or coursework**, along with basic machine learning, including training and evaluating a model. Building on that foundation, we explore what it takes to deploy a model, determine whether it works well enough, manage its failures, and operate and improve the system as data and the world change.
+This course is for students who want to **build and operate AI-powered software systems** that people can depend on. We assume familiarity with core software engineering practices from **17-313 or previous software engineering experience (e.g., an internship)**, along with basic machine learning, including training and evaluating a model. Building on that foundation, we explore what it takes to deploy a model, determine whether it works well enough, manage its failures, and operate and improve the system as data and the world change.
 
 The course is particularly suited to **software engineers who want to build production ML systems and AI agents**, including students interested in roles such as **AI Engineer, ML Engineer, MLOps Engineer,** or **Forward Deployed Engineer**. Students will learn how to adapt familiar engineering practices to systems whose behavior depends on learned models, data, and probabilistic outputs. Through hands-on work, they will gain experience with ML pipelines, deployment, monitoring, behavioral testing, and production infrastructure.
 
@@ -62,7 +62,7 @@ Examples and case studies emphasize real applications with practical and commerc
 - **Units:** 9
 - **Schedule:** Two sessions per week, usually lectures; recitations every other week.
 - **Expected background:** Prior knowledge of software engineering and basic machine learning.
-- **Software engineering preparation:** 17-313, or significant software engineering experience subject to instructor approval.
+- **Software engineering preparation:** 17-313, or previous software engineering experience (e.g., an internship).
 - **Counts toward:** CS elective.
 - **Additional credit:** Software Engineering Concentration credit to be confirmed.
 - **Final exam:** None.
