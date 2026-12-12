@@ -82,7 +82,7 @@
     numDays: 0
   lab:
     handout: ''
-    name: 'Stream processing: Apache Kafka'
+    name: 'Lab 1: Stream Processing with Apache Kafka'
     slides: ''
   lecture:
     link: ''
@@ -473,7 +473,7 @@
     numDays: 0
   lab:
     handout: ''
-    name: Model Testing
+    name: 'Lab 2: Model Testing'
     slides: ''
   lecture:
     link: ''
@@ -771,7 +771,7 @@
     numDays: 0
   lab:
     handout: ''
-    name: Continuous Integration
+    name: 'Lab 3: ML Pipeline Testing'
     slides: ''
   lecture:
     link: ''
@@ -1069,7 +1069,7 @@
     numDays: 0
   lab:
     handout: ''
-    name: ML Pipeline Testing
+    name: 'Lab 4: Monitoring with Prometheus and Grafana'
     slides: ''
   lecture:
     link: ''
@@ -1361,7 +1361,7 @@
     numDays: 0
   lab:
     handout: ''
-    name: 'Monitoring: Prometheus and Grafana'
+    name: 'Lab 5: Agents and MCP'
     slides: ''
   lecture:
     link: ''
@@ -1653,7 +1653,7 @@
     numDays: 0
   lab:
     handout: ''
-    name: Agents and MCP
+    name: 'Lab 6: TBD'
     slides: ''
   lecture:
     link: ''
@@ -1947,7 +1947,7 @@
     numDays: 0
   lab:
     handout: ''
-    name: Model Explainability Tools
+    name: 'Lab 7: Model Explainability Tools'
     slides: ''
   lecture:
     link: ''
@@ -2096,7 +2096,7 @@
     numDays: 0
   lab:
     handout: ''
-    name: Operations Agent Evaluation and Security
+    name: 'Lab 8: Operations Agent Evaluation and Security'
     slides: ''
   lecture:
     link: ''
