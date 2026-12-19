@@ -215,6 +215,32 @@ hide:
 {% if schedule %}
 {% set ns = namespace(homework_days_left=0, problemset_days_left=0) %}
 
+{#- Assignments & Project rowspans: an item spans from its release row to the row of
+    its "Due <date>", stopping before the next item's release row. -#}
+{%- set sp = namespace(spans=[], starts=[]) -%}
+{%- for d in schedule -%}
+    {%- if (d.assignment and d.assignment.name != "") or d.homework.name != "" -%}
+        {%- set sp.starts = sp.starts + [loop.index0] -%}
+    {%- endif -%}
+{%- endfor -%}
+{%- for d in schedule -%}
+    {%- set i = loop.index0 -%}
+    {%- set ss = namespace(end=i, next=schedule|length) -%}
+    {%- if i in sp.starts -%}
+        {%- for s in sp.starts if s > i and ss.next == schedule|length -%}{%- set ss.next = s -%}{%- endfor -%}
+        {%- for item in [d.assignment, d.homework] if item and item.name != "" and item.deadline.startswith("Due ") -%}
+            {%- for d2 in schedule -%}
+                {%- if loop.index0 > i and d2.date == item.deadline[4:] -%}
+                    {%- set ss.end = [ss.end, loop.index0]|max -%}
+                {%- endif -%}
+            {%- endfor -%}
+        {%- endfor -%}
+        {%- set sp.spans = sp.spans + [[ss.end, ss.next - 1]|min - i + 1] -%}
+    {%- else -%}
+        {%- set sp.spans = sp.spans + [0] -%}
+    {%- endif -%}
+{%- endfor -%}
+
 <table>
     <thead>
         <th><b>Date</b></th>
@@ -300,7 +326,7 @@ hide:
 
             {%- set has_assignment = schedule_day.assignment and schedule_day.assignment.name != "" -%}
             {% if schedule_day.homework.name != "" or has_assignment %}
-                <td rowspan="{{ schedule_day.homework.numDays if schedule_day.homework.name != '' else 1 }}"><span class="schedule-homework">
+                <td rowspan="{{ sp.spans[loop.index0] }}"><span class="schedule-homework">
                     {% for item in [schedule_day.assignment, schedule_day.homework] if item and item.name != "" %}
                     <b>{{item.name}}</b>
                     <br/>
@@ -317,7 +343,7 @@ hide:
                     {% if not loop.last %}<br/><br/>{% endif %}
                     {% endfor %}
                 </span></td>
-                {% set ns.homework_days_left = (schedule_day.homework.numDays if schedule_day.homework.name != '' else 1) - 1 %}
+                {% set ns.homework_days_left = sp.spans[loop.index0] - 1 %}
             {% else %}
                 {% if ns.homework_days_left > 0 %}
                     {% set ns.homework_days_left = ns.homework_days_left - 1 %}
