@@ -630,12 +630,12 @@
     slides: ''
   lecture:
     link: ''
-    name: Quiz 1 + Automating and Testing ML Pipelines
+    name: Automating and Testing ML Pipelines
   problemset:
-    deadline: ''
+    deadline: In class
     link: ''
-    name: ''
-    numDays: 0
+    name: Quiz 1
+    numDays: 1
   reading:
     link: ''
     name: ''
@@ -1133,12 +1133,12 @@
     slides: ''
   lecture:
     link: ''
-    name: Quiz 2 + Security
+    name: Security
   problemset:
-    deadline: ''
+    deadline: In class
     link: ''
-    name: ''
-    numDays: 0
+    name: Quiz 2
+    numDays: 1
   reading:
     link: ''
     name: ''
@@ -2160,12 +2160,12 @@
     slides: ''
   lecture:
     link: ''
-    name: Quiz 3 + ML Technical Debt and Wrap-up
+    name: ML Technical Debt and Wrap-up
   problemset:
-    deadline: ''
+    deadline: In class
     link: ''
-    name: ''
-    numDays: 0
+    name: Quiz 3
+    numDays: 1
   reading:
     link: ''
     name: ''
